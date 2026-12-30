@@ -1,6 +1,6 @@
 <p align="center"><a href="https://dispatch911.vercel.app"><img src=".github/banner.jpg" alt="DISPATCH 911: A 911 emergency dispatch simulator. Answer calls and send police, fire and ambulance crews across a 3D city." width="100%"></a></p>
 
-<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
+<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitstudio.vercel.app">Boseit Studio</a>.</b> It is not a browser game.</p>
 <p align="center"><a href="https://dispatch911.vercel.app"><b>Website</b></a> · <a href="https://dispatch911.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/dispatch-911"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=0twtew_1x48"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=dispatch-911"><b>All releases</b></a></p>
 
 > [!NOTE]
@@ -41,7 +41,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 <img src="screenshots/dispatch-911-gameplay-1.gif" alt="DISPATCH 911 gameplay clip 1" width="49%"> <img src="screenshots/dispatch-911-gameplay-2.gif" alt="DISPATCH 911 gameplay clip 2" width="49%">
 
-**DISPATCH 911** is a free downloadable desktop game for Windows and macOS by Boseit Games. It is not a browser game.
+**DISPATCH 911** is a free downloadable desktop game for Windows and macOS by Boseit Studio. It is not a browser game.
 
 Answer 911 calls in a made-up city, work out what is really going on, and send the right police, fire and ambulance crews. Every minute you take, the incident gets worse. Start as a Trainee Dispatcher and work up to Citywide Emergency Commissioner. Everything in the game is fiction.
 
@@ -135,11 +135,11 @@ The game works fully offline. A free Boseit account adds cloud saves, so your ca
 
 ## Support and bug reports
 
-In the game, open the pause menu and choose Report a bug. This attaches your game version. You can also use the [DISPATCH 911 support page](https://dispatch911.vercel.app/support) or the [Boseit Games support page](https://boseitgames.vercel.app/support). To delete your Boseit account, see [account deletion](https://dispatch911.vercel.app/account-deletion).
+In the game, open the pause menu and choose Report a bug. This attaches your game version. You can also use the [DISPATCH 911 support page](https://dispatch911.vercel.app/support) or the [Boseit Studio support page](https://boseitstudio.vercel.app/support). To delete your Boseit account, see [account deletion](https://dispatch911.vercel.app/account-deletion).
 
 ## Credits and licences
 
-DISPATCH 911 is made by Boseit Games (Aarush). Many of the 3D vehicle models are based on free models by other artists, used under Creative Commons Attribution licences (CC BY 4.0 and CC BY 3.0) and modified for the game. The full list of works, authors and licences is in the game under Credits. The game also uses open-source software including Electron, React, Three.js and supabase-js. See the [software information page](https://dispatch911.vercel.app/software).
+DISPATCH 911 is made by Boseit Studio (Aarush). Many of the 3D vehicle models are based on free models by other artists, used under Creative Commons Attribution licences (CC BY 4.0 and CC BY 3.0) and modified for the game. The full list of works, authors and licences is in the game under Credits. The game also uses open-source software including Electron, React, Three.js and supabase-js. See the [software information page](https://dispatch911.vercel.app/software).
 
 ## Privacy
 
@@ -165,4 +165,4 @@ Please report security problems privately, as described in the [security policy]
 
 ---
 
-DISPATCH 911 © Boseit Games. All rights reserved. Screenshots and clips are from the real game.
+DISPATCH 911 © Boseit Studio. All rights reserved. Screenshots and clips are from the real game.
