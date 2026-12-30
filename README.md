@@ -1,7 +1,7 @@
 <p align="center"><a href="https://dispatch911.vercel.app"><img src=".github/banner.jpg" alt="DISPATCH 911: A 911 emergency dispatch simulator. Answer calls and send police, fire and ambulance crews across a 3D city." width="100%"></a></p>
 
 <p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
-<p align="center"><a href="https://dispatch911.vercel.app"><b>Website</b></a> · <a href="https://dispatch911.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/dispatch-911"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=qZ9cyhOJ20Y"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=dispatch-911"><b>All releases</b></a></p>
+<p align="center"><a href="https://dispatch911.vercel.app"><b>Website</b></a> · <a href="https://dispatch911.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/dispatch-911"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=0twtew_1x48"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=dispatch-911"><b>All releases</b></a></p>
 
 > [!NOTE]
 > This is the public showcase for DISPATCH 911. The game is free to play but it is not open source: the source code is private, and this repository holds no game code. Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds).
@@ -33,7 +33,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Trailer
 
-<a href="https://www.youtube.com/watch?v=qZ9cyhOJ20Y"><img src="https://img.youtube.com/vi/qZ9cyhOJ20Y/maxresdefault.jpg" alt="DISPATCH 911 official trailer on YouTube" width="100%"></a>
+<a href="https://www.youtube.com/watch?v=0twtew_1x48"><img src="https://img.youtube.com/vi/0twtew_1x48/maxresdefault.jpg" alt="DISPATCH 911 official trailer on YouTube" width="100%"></a>
 
 ## Screenshots
 
