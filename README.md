@@ -8,13 +8,13 @@
 
 ## Download
 
-Latest version: **<!-- sync:version:dispatch-911 -->1.2.2<!-- /sync -->**, released <!-- sync:date:dispatch-911 -->7 December 2026<!-- /sync -->.
+Latest version: **<!-- sync:version:dispatch-911 -->1.2.4<!-- /sync -->**, released <!-- sync:date:dispatch-911 -->1 January 2027<!-- /sync -->.
 
 <!-- sync:downloads:dispatch-911 -->
 | Build | Download | Size |
 |---|---|---|
-| Windows installer (64-bit) | [DISPATCH911-1.2.2-windows-x64-setup.exe](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-windows-x64-setup.exe) | 145 MB |
-| macOS, Apple silicon | [DISPATCH911-1.2.2-macos-arm64.dmg](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.2/DISPATCH911-1.2.2-macos-arm64.dmg) | 170 MB |
+| Windows installer (64-bit) | [DISPATCH911-1.2.4-windows-x64-setup.exe](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.4/DISPATCH911-1.2.4-windows-x64-setup.exe) | 184 MB |
+| macOS, Apple silicon | [DISPATCH911-1.2.4-macos-arm64.dmg](https://github.com/boseit-dev/boseit-builds/releases/download/dispatch-911-1.2.4/DISPATCH911-1.2.4-macos-arm64.dmg) | 201 MB |
 <!-- /sync -->
 
 Installed copies update themselves. Installing steps are [below](#installing).
@@ -24,8 +24,8 @@ Installed copies update themselves. Installing steps are [below](#installing).
 <!-- sync:checksums:dispatch-911 -->
 | File | SHA-256 |
 |---|---|
-| `DISPATCH911-1.2.2-windows-x64-setup.exe` | `a1a347557dd32b0e870d21e20e40c8343377ba43f5beb62a74ac9ca44f271ee2` |
-| `DISPATCH911-1.2.2-macos-arm64.dmg` | `5e4d8ed39da4e718d5dd109df63e66fb838b2d4363ebca59f3aa40c18b978b45` |
+| `DISPATCH911-1.2.4-windows-x64-setup.exe` | `c67e7c933d6a37dfea39bb6f65e45436871b70f8b720e5ae367a28eb272d89a9` |
+| `DISPATCH911-1.2.4-macos-arm64.dmg` | `130b07839040c3b6dc336faab47441929ad35d72dfc4add0ce64950a8d52e5af` |
 <!-- /sync -->
 
 To check a download on a Mac, run `shasum -a 256` followed by the file name in Terminal. On Windows, run `certutil -hashfile` followed by the file name and `SHA256` in Command Prompt. The result should match the table.
@@ -61,7 +61,8 @@ DISPATCH 911 is a single-player game with LAN co-op. Up to four dispatchers can 
 
 ## Platforms and system requirements
 - **Windows:** Windows 10 or 11, 64-bit (x64), with a WebGL 2 capable GPU and up-to-date drivers.
-- **macOS:** macOS 12 Monterey or later, **Apple silicon only** (M1 or newer). Intel Macs aren't supported.
+- **macOS:** macOS 13 Ventura or later, **Apple silicon only** (M1 or newer). Intel Macs aren't supported.
+- **Older Macs:** on macOS 12, use [version 1.2.3](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.3). It has the same game, and it's the last version for older Macs.
 - **Storage:** about 400 MB free.
 - **Internet:** not needed to play. It is used for cloud saves, signing in and bug reports.
 - Linux and phones aren't supported.
@@ -150,6 +151,8 @@ Without an account, your saves, settings and achievements stay on your computer.
 <!-- sync:history:dispatch-911 -->
 | Version | Released | Release notes |
 |---|---|---|
+| 1.2.4 | 1 January 2027 | [What's new in 1.2.4](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.4) |
+| 1.2.3 | 1 January 2027 | [What's new in 1.2.3](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.3) |
 | 1.2.2 | 7 December 2026 | [What's new in 1.2.2](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.2) |
 | 1.2.1 | 6 December 2026 | [What's new in 1.2.1](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.1) |
 | 1.2.0 | 23 November 2026 | [What's new in 1.2.0](https://github.com/boseit-dev/boseit-builds/releases/tag/dispatch-911-1.2.0) |
